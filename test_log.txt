@@ -1,9 +1,0 @@
-=== Qt SVG Write Test ===
-Qt version: 6.12.0
-
---- QImageReader supported formats ---
-Contains SVG: YES
-  -> svg
-
---- QImageWriter supported formats ---
-Contains SVG: NO

@@ -103,7 +103,7 @@ void MainWindow::setupUI()
 
     sidebarLayout->addStretch();
 
-    auto *version = new QLabel("Marhaban Converter · v2.2.0");
+    auto *version = new QLabel("Marhaban Converter · v2.2.1");
     version->setObjectName("versionLabel");
     sidebarLayout->addWidget(version);
 
