@@ -3,6 +3,7 @@
 #include <QFile>
 #include <QFileInfo>
 #include <QRegularExpression>
+#include <QCoreApplication>
 
 ImageCompressionService::ImageCompressionService(QObject *parent)
     : QObject(parent),
@@ -34,6 +35,10 @@ bool ImageCompressionService::isRunning() const
 
 QString ImageCompressionService::ffmpegPath() const
 {
+    QString binPath = QCoreApplication::applicationDirPath() + "/bin/ffmpeg.exe";
+    if (QFileInfo::exists(binPath)) {
+        return binPath;
+    }
     return "ffmpeg";
 }
 

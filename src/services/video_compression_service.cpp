@@ -4,6 +4,7 @@
 #include <QFile>
 #include <QFileInfo>
 #include <QRegularExpression>
+#include <QCoreApplication>
 
 VideoCompressionService::VideoCompressionService(QObject *parent)
     : QObject(parent),
@@ -42,6 +43,10 @@ bool VideoCompressionService::isRunning() const
 
 QString VideoCompressionService::ffmpegPath() const
 {
+    QString binPath = QCoreApplication::applicationDirPath() + "/bin/ffmpeg.exe";
+    if (QFileInfo::exists(binPath)) {
+        return binPath;
+    }
     return "ffmpeg";
 }
 

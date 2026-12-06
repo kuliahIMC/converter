@@ -458,20 +458,26 @@ void ImageConverterService::handleFinished(
         return;
     }
 
-    QImageReader reader(outputPath_);
-    QImage image = reader.read();
+    // Qt 6.12 lu gak punya plugin qwebp.dll, jadi jangan validasi WebP/AVIF pake Qt.
+    // Kalau FFmpeg udah exit 0 dan file ada, anggap berhasil.
+    const QString outExt = QFileInfo(outputPath_).suffix().toLower();
+    if (outExt != "webp" && outExt != "avif" && outExt != "tiff" && outExt != "tif" && outExt != "jp2" && outExt != "tga") {
 
-    if (image.isNull()) {
-        const QString readerError = reader.errorString();
+        QImageReader reader(outputPath_);
+        QImage image = reader.read();
 
-        QFile::remove(outputPath_);
-        cleanup();
+        if (image.isNull()) {
+            const QString readerError = reader.errorString();
 
-        emit failed(
-            "File output gagal dibaca sebagai gambar: " +
-            readerError
-        );
-        return;
+            QFile::remove(outputPath_);
+            cleanup();
+
+            emit failed(
+                "File output gagal dibaca sebagai gambar: " +
+                readerError
+            );
+            return;
+        }
     }
 
     const QString result = outputPath_;

@@ -3,6 +3,7 @@
 #include <QFileInfo>
 #include <QRegularExpression>
 #include <QDir>
+#include <QCoreApplication>
 
 VideoConverterService::VideoConverterService(QObject *parent)
     : QObject(parent)
@@ -39,6 +40,10 @@ bool VideoConverterService::isRunning() const
 
 QString VideoConverterService::ffmpegPath() const
 {
+    QString binPath = QCoreApplication::applicationDirPath() + "/bin/ffmpeg.exe";
+    if (QFileInfo::exists(binPath)) {
+        return binPath;
+    }
     return QStringLiteral("ffmpeg");
 }
 
@@ -101,6 +106,18 @@ void VideoConverterService::convert(
         arguments << "-an"
                   << "-vf"
                   << "fps=15,scale=640:-1:flags=lanczos";
+    }
+    else if (extension == "mpeg" || extension == "mpg") {
+        arguments << "-c:v" << "mpeg2video"
+                  << "-q:v" << "5"
+                  << "-c:a" << "mp2"
+                  << "-b:a" << "192k";
+    }
+    else if (extension == "ogv") {
+        arguments << "-c:v" << "libtheora"
+                  << "-q:v" << "6"
+                  << "-c:a" << "libvorbis"
+                  << "-q:a" << "5";
     }
     else {
         arguments << "-c:v" << "libx264"

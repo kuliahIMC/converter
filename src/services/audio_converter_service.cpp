@@ -4,7 +4,7 @@
 #include <QFileInfo>
 #include <QDir>
 #include <QRegularExpression>
-
+#include <QCoreApplication>
 #include "format_registry.h"
 
 AudioConverterService::AudioConverterService(QObject *parent)
@@ -42,6 +42,10 @@ bool AudioConverterService::isRunning() const
 
 QString AudioConverterService::ffmpegPath() const
 {
+    QString binPath = QCoreApplication::applicationDirPath() + "/bin/ffmpeg.exe";
+    if (QFileInfo::exists(binPath)) {
+        return binPath;
+    }
     return "ffmpeg";
 }
 

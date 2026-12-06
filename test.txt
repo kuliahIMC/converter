@@ -1,0 +1,33 @@
+rencana update berikutnya adalah fitur slider box
+
+poin poin 
+
+1. di dalam sidebar marhaban Converter paling bawah ada slide box
+   saat orang menekan itu akan ada pop up peringatan " anda akan di alihkan ke ruang editing slider box " stuju/batal
+
+2. saat menekan sejutu maka app marhaban coverter di tutup dan muncul jendela baru sebagai ruangan silder box
+
+3. isi nya tool bar (file, viewe, tools, help )
+
+4. panel kiri (membuat folder atau menampung folder sebanyak mungkin jika aplikasi di tutup maka 
+   folder yang pernah masuk bakal tetap ada cara remove tinggal klik kanan dan ada dua opsi hapus benaran atau hanya hapus daftar,
+   )
+5. custume shorcut yang kayak obs camere jadi di atas sidebar editor ada costum hoskey 
+   sesuai folder yang terdaftar jika ada 3 folder maka ada 3 folder yang belum punya shorcut costum
+   fungsi nya adalah untuk menjadikan shorcut pemindahan isi folder hanya (video foto dan audio )
+
+6. thumbail saat ada gambar maka thubmnail langsung deteksi video dan foto dengan tampilan awal nya ada pun audio hanya tapilan icon audio
+   
+7. bikin aturam main jika sedang di dalam foler A dan sedang melakukan pemindahan isi foto video audio maka perpindahan klik ke folder yang lain 
+  di halang jika ke klik folder B maka ada pop up anda sedang memindahkan file klik lanjut untuk pindah folder 
+  naah saat pindah folder beberapa file yang telah di pindah kan bakal benaran pindah jadi bukan saat pencet shorcut
+  file yang di file exploler langsuung pindah 
+
+8. canvas dan viewe yang bagus dan tergantung apa yang sedang di tampil kan jika gambar maka akan ada zoom dengan animasi halus dan ada animasi lempar 
+   jika sedang melihat video maka bisa memutar video jika audio juga begitu hanya tampilan ikon tapi ada suara nya
+   (pastikan semua jenis file bisa kelihatan )
+
+9. navigasi <- dan -> untuk pindah pindah gambar/video yang ada di tumbnail atau flimstrip 
+
+10. chorcut bawaan ctrl + k + o (open folder ) ctrl + k + f (open file )
+    ctrl + z (undo jika salam masuk file ke sebuah folder ) ctrl + y (redo untuk mengulang yang sudah di undo )
