@@ -3,12 +3,14 @@
 project(MarhabanConverter
     VERSION 2.2.1
     DESCRIPTION "Marhaban Studio Desktop Media Converter"
+    HOMEPAGE_URL "https://github.com/kuliahIMC/converter"
     LANGUAGES CXX
 )
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
+set(PROJECT_LICENSE "MIT")
 
 set(CMAKE_PREFIX_PATH "C:/Qt/6.12.0/mingw_64")
 
