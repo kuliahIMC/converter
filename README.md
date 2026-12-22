@@ -20,7 +20,7 @@
   <a href="https://github.com/kuliahIMC/converter/releases">
     <img src="https://img.shields.io/github/downloads/kuliahIMC/converter/total?style=for-the-badge" alt="Jumlah Unduhan">
   </a>
-  <img src="https://img.shields.io/badge/Versi-2.1.0-0078D4?style=for-the-badge" alt="Versi 2.1.0">
+  <img src="https://img.shields.io/badge/Versi-2.2.1-0078D4?style=for-the-badge" alt="Versi 2.2.1">
   <img src="https://img.shields.io/badge/Windows-x64-0078D4?style=for-the-badge" alt="Windows x64">
   <img src="https://img.shields.io/badge/C++-17-00599C?style=for-the-badge" alt="C++17">
   <img src="https://img.shields.io/badge/Qt-6.12-41CD52?style=for-the-badge" alt="Qt 6">
