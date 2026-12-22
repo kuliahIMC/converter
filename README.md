@@ -25,7 +25,7 @@
   <img src="https://img.shields.io/badge/C++-17-00599C?style=for-the-badge" alt="C++17">
   <img src="https://img.shields.io/badge/Qt-6.12-41CD52?style=for-the-badge" alt="Qt 6">
   <img src="https://img.shields.io/badge/FFmpeg-9.0.1-007808?style=for-the-badge" alt="FFmpeg">
-  <img src="https://img.shields.io/badge/Lisensi-Proprietary-6F4BFF?style=for-the-badge" alt="Lisensi Proprietary">
+  <img src="https://img.shields.io/badge/Lisensi-MIT-yellow?style=for-the-badge" alt="Lisensi MIT">
 </p>
 
 ---
@@ -305,7 +305,7 @@ installer/output/
 
 ## ⚖️ Lisensi dan Pemberitahuan Pihak Ketiga
 
-Marhaban Converter merupakan perangkat lunak berpemilik (*proprietary software*) yang dikembangkan oleh **Marhaban Studio**.
+Marhaban Converter dirilis di bawah **MIT License**. Lihat berkas [LICENSE](LICENSE) untuk detailnya.
 
 Proyek ini menggunakan beberapa teknologi dan pustaka pihak ketiga, termasuk:
 
@@ -314,8 +314,6 @@ Proyek ini menggunakan beberapa teknologi dan pustaka pihak ketiga, termasuk:
 - **MinGW** — Pustaka runtime tunduk pada lisensi masing-masing.
 
 Pemberitahuan lisensi pihak ketiga dan penyediaan kode sumber yang diwajibkan harus dipenuhi sesuai ketentuan lisensi terkait.
-
-Aplikasi Marhaban Converter sendiri tidak menggunakan lisensi yang sama dengan seluruh dependensi pihak ketiganya.
 
 ---
 
